@@ -1,0 +1,701 @@
+{
+  "boltSlidesVersion": 1,
+  "boltSlidesId": "11011050-f9d6-4d43-8a9e-3e43af51bbaf",
+  "deck": {
+    "title": "Elementa Wellness & Adventure Retreat",
+    "transition": "fade",
+    "font": "inter",
+    "accent": "#2a9d8f"
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "position": 0,
+      "layout": "cover",
+      "props": {
+        "kicker": "",
+        "title": "Elementa\n==Wellness Adventure== Retreat",
+        "subtitle": "An integrated wellness, education,\nneuroscience, and outdoor-adventure\ndestination on the Sooke waterfront, British Columbia.",
+        "image": "/Adrift-View2.webp",
+        "dim": 0.55,
+        "foot": "5449 Sooke Road · Sooke, BC · Vancouver Island",
+        "partner": "In Partnership with BrainStim",
+        "partnerLogo": "/BrainStim-Logo2.png"
+      },
+      "background": {
+        "type": "image",
+        "url": "/Adrift-View2.webp",
+        "dim": 0.55
+      },
+      "animation": "cascade",
+      "transition": "zoom",
+      "nav": null,
+      "notes": "Open with the location: waterfront in Sooke, BC. This is about combining wellness practitioners, outdoor adventure, and waterfront dining into one coordinated destination — not a conventional spa.",
+      "status": "none"
+    },
+    {
+      "id": "s2",
+      "position": 1,
+      "layout": "agenda",
+      "props": {
+        "kicker": "Agenda",
+        "title": "What We'll Cover.",
+        "items": [
+          {
+            "title": "Vision & Mission",
+            "hint": "The concept"
+          },
+          {
+            "title": "Location & Property",
+            "hint": "The asset"
+          },
+          {
+            "title": "Business Opportunity",
+            "hint": "The market"
+          },
+          {
+            "title": "Products & Services",
+            "hint": "The offering"
+          },
+          {
+            "title": "Operating Model",
+            "hint": "How it works"
+          }
+        ]
+      },
+      "background": {
+        "type": "color",
+        "color": "var(--bg)"
+      },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "Preview the arc. We'll move from the concept to the asset to the market opportunity, then into the product and how it operates day-to-day.",
+      "status": "none"
+    },
+    {
+      "id": "s3",
+      "position": 2,
+      "layout": "section",
+      "props": {
+        "n": 1,
+        "kicker": "Section 01",
+        "title": "Vision & Mission",
+        "image": "https://images.pexels.com/photos/9353817/pexels-photo-9353817.jpeg?auto=compress&cs=tinysrgb&w=1600",
+        "dim": 0.5
+      },
+      "background": {
+        "type": "image",
+        "url": "https://images.pexels.com/photos/9353817/pexels-photo-9353817.jpeg?auto=compress&cs=tinysrgb&w=1600",
+        "dim": 0.5
+      },
+      "animation": "cascade",
+      "transition": "zoom",
+      "nav": null,
+      "notes": "Section divider — pause here, then move into the vision.",
+      "status": "none"
+    },
+    {
+      "id": "s4",
+      "position": 3,
+      "layout": "statement",
+      "props": {
+        "kicker": "Vision",
+        "title": "A ==Vancouver Island Destination== for Wellness, Adventure, and Coastal Rest.",
+        "body": "Integrating active living, outdoor education, and restorative experiences on the Sooke waterfront."
+      },
+      "background": {
+        "type": "color",
+        "color": "var(--bg)"
+      },
+      "animation": "fade",
+      "transition": null,
+      "nav": null,
+      "notes": "Read the vision statement. Pause. Then say: this is not another spa — it's a coordinated destination that brings wellness, adventure, and education together in one waterfront setting.",
+      "status": "none"
+    },
+    {
+      "id": "s24",
+      "position": 4,
+      "layout": "statement",
+      "props": {
+        "kicker": "Vision & Mission",
+        "title": "A ==Neuroscience-Based Assessment== of Every Experience.",
+        "body": "A key component of this initiative is our collaboration with BrainStim, using neuroscience-based assessment and data collection to explore the effects of our programs. By collecting data before and after participation, we hope to understand whether measurable changes in neurological functioning and indicators such as cortisol, dopamine, and serotonin levels associated with neuroplasticity can be identified following one- or two-day wellness experiences — and how different combinations of nature exposure, physical activity, relaxation, breathwork, and meditation may influence participants. Our study will include individuals from the **{c:accent}adventure tourism industry, veterans, first responders and First Nations communities{/c}** where there is interest in participating in this research.",
+        "wide": true
+      },
+      "background": {
+        "type": "color",
+        "color": "var(--bg)"
+      },
+      "animation": "fade",
+      "transition": null,
+      "nav": null,
+      "notes": "Our collaboration with BrainStim uses neuroscience-based assessment and data collection before and after participation, to explore whether measurable changes in neurological functioning and neuroplasticity indicators follow one- or two-day wellness experiences — and how nature exposure, physical activity, relaxation, breathwork, and meditation combine to influence participants. Open to adventure tourism industry members, veterans, first responders and First Nations communities.",
+      "status": "none"
+    },
+    {
+      "id": "s23",
+      "position": 5,
+      "layout": "accordion",
+      "props": {
+        "kicker": "Vision & Mission",
+        "title": "Our Proposed Partnership with BrainStim.",
+        "items": [
+          {
+            "title": "Programs and Research for Our Communities",
+            "body": "Our proposed partnership with BrainStim would focus on developing programs and research opportunities for local veterans, First Nations communities and first responders."
+          },
+          {
+            "title": "A Unique Waterfront Setting",
+            "body": "Our waterfront property on the Sooke Basin offers a unique environment for exploring the relationship between nature, physical activity, relaxation and overall well-being — with access to kayaking, cycling, forest bathing, walking, meditation and other nature-based activities. Our commercial dock also offers distinct competitive advantages, with the potential to integrate marine-based wellness experiences and adventure tourism into the broader program."
+          },
+          {
+            "title": "A More Comprehensive Approach",
+            "body": "While many wellness businesses concentrate on individual services such as massage, fitness, meditation or spa treatments, Elementa proposes a more comprehensive approach — bringing together wellness services, guided outdoor experiences, hospitality, adventure tourism and opportunities for rest, reflection and personal development."
+          },
+          {
+            "title": "Our Ultimate Vision",
+            "body": "To establish Elementa as a place where neuroscience, nature, adventure and wellness come together. Through our partnership with BrainStim, we hope to create opportunities for clinical collaboration, community-supported programs, research initiatives, educational retreats and professional development workshops, while building a better understanding of the relationship between the natural environment and human well-being."
+          }
+        ]
+      },
+      "background": {
+        "type": "color",
+        "color": "var(--bg)"
+      },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "This slide outlines the BrainStim partnership: community programs for veterans, First Nations and first responders; the advantages of the Sooke Basin waterfront; our comprehensive model versus single-service providers; neuroscience-based assessment with pre/post data collection to explore neuroplasticity; and the long-term vision of combining neuroscience, nature, adventure and wellness.",
+      "status": "none"
+    },
+    {
+      "id": "s5",
+      "position": 6,
+      "layout": "pillars",
+      "props": {
+        "title": "Core Principles",
+        "items": [
+          {
+            "title": "Healing Environment",
+            "body": "Focused on wellbeing and personal development for every guest."
+          },
+          {
+            "title": "Indoor + Outdoor",
+            "body": "A combination of indoor wellness services and outdoor experiences."
+          },
+          {
+            "title": "Flexible Participation",
+            "body": "Guests choose the level of involvement that suits them."
+          },
+          {
+            "title": "Practitioner Collaboration",
+            "body": "Working with independent practitioners and established local businesses."
+          },
+          {
+            "title": "Science\nBased",
+            "body": "Our partnership with BrainStim measuring clients' neuroplasticity."
+          },
+          {
+            "title": "Balanced Model",
+            "body": "Retreat experiences balanced with ongoing individual appointments."
+          }
+        ]
+      },
+      "background": {
+        "type": "color",
+        "color": "var(--bg)"
+      },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "These six principles guide every decision — from practitioner selection to scheduling to pricing. The flexibility principle is key: not every customer needs a full retreat.",
+      "status": "none"
+    },
+    {
+      "id": "s6",
+      "position": 7,
+      "layout": "section",
+      "props": {
+        "n": 2,
+        "kicker": "Section 02",
+        "title": "Location & Property",
+        "subtitle": "{c:accent}Where nature becomes part\nof the healing.{/c}",
+        "image": "/SOOKE-Building2.jpg.jpg",
+        "dim": 0.5
+      },
+      "background": {
+        "type": "image",
+        "url": "/SOOKE-Building2.jpg.jpg",
+        "dim": 0.5
+      },
+      "animation": "cascade",
+      "transition": "zoom",
+      "nav": null,
+      "notes": "Section break — now we move to the physical asset.",
+      "status": "none"
+    },
+    {
+      "id": "s25",
+      "position": 8,
+      "layout": "statement",
+      "props": {
+        "kicker": "Location & Property",
+        "title": "Wellness is {c:accent}Not Confined{/c} to a Treatment Room.",
+        "body": "Our location offers an extraordinary connection to both the ocean and the Galloping Goose Regional Trail, providing direct access to some of Vancouver Island’s most beautiful natural spaces.\n\nFrom our doorstep, guests can explore the coastline by kayak or paddleboard, travel by electric bike through forested trails, or venture to nearby natural destinations such as the Sooke Potholes, where the peaceful surroundings provide an ideal setting for meditation, breathwork and mindfulness.\n\nWe believe this combination of natural surroundings, oceanfront access, culinary experiences, outdoor adventure and holistic wellness creates something truly unique: a destination where nature becomes an integral part of the healing journey.",
+        "wide": true
+      },
+      "background": {
+        "type": "color",
+        "color": "var(--bg)"
+      },
+      "animation": "fade",
+      "transition": null,
+      "nav": null,
+      "notes": "Set up the location advantage: direct ocean access and the Galloping Goose Regional Trail at the doorstep. Kayak and paddleboard on the coastline, e-bike through forested trails, and the Sooke Potholes for meditation, breathwork and mindfulness. Close on the combination — nature, oceanfront access, dining, adventure and wellness — as what makes Elementa unique.",
+      "status": "none"
+    },
+    {
+      "id": "s7",
+      "position": 9,
+      "layout": "bento",
+      "props": {
+        "kicker": "The Asset",
+        "title": "Existing Waterfront Infrastructure.",
+        "tiles": [
+          {
+            "k": "Zoning",
+            "title": "C4 Commercial",
+            "body": "Existing commercial zoning with waterfront dock area. All tenure and permitted uses to be verified.",
+            "c": 2,
+            "r": 1
+          },
+          {
+            "k": "Building",
+            "title": "~5,000 Sq Ft",
+            "body": "Existing commercial building, historically three lease spaces.",
+            "c": 2,
+            "r": 1
+          },
+          {
+            "k": "Wellness space",
+            "title": "~2,000 Sq Ft",
+            "body": "Three-bedroom residence proposed for conversion into wellness centre.",
+            "c": 2,
+            "r": 1
+          },
+          {
+            "k": "Restaurant",
+            "fig": "14 yrs",
+            "title": "Stickleback Eatery",
+            "body": "120-seat oceanfront restaurant — meals, refreshments, group dining.",
+            "c": 2,
+            "r": 1,
+            "variant": "accent"
+          },
+          {
+            "k": "Adventure",
+            "fig": "30 yrs",
+            "title": "Rush Adventures",
+            "body": "Established kayak & paddleboard company on site.",
+            "c": 2,
+            "r": 1,
+            "variant": "accent"
+          },
+          {
+            "k": "Education",
+            "fig": "25 yrs",
+            "title": "Westcoast Adventure College",
+            "body": "BC accredited college — education and training partnerships.",
+            "c": 2,
+            "r": 1,
+            "variant": "accent"
+          }
+        ]
+      },
+      "background": {
+        "type": "color",
+        "color": "var(--bg)"
+      },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "The key advantage: this isn't starting from scratch. We have an existing commercial building, C4 zoning, a waterfront dock, and three established on-site businesses with 14, 30, and 25 years of operation. The floating sauna (Adrift) is proposed.",
+      "status": "none"
+    },
+    {
+      "id": "s8",
+      "position": 10,
+      "layout": "section",
+      "props": {
+        "kicker": "Partnership",
+        "title": "Our {c:accent}Partnership{/c} with BrainStim",
+        "image": "https://images.pexels.com/photos/3985485/pexels-photo-3985485.jpeg?auto=compress&cs=tinysrgb&w=1600",
+        "dim": 0.5,
+        "body": "Our partnership with BrainStim will allow us to offer TMS treatment on our commercial floating sauna, as well as monitoring our clients’ neuroplasticity after going through our one-day or two-day program.",
+        "logo": "/BrainStim-Logo2.png"
+      },
+      "background": {
+        "type": "image",
+        "url": "https://images.pexels.com/photos/3985485/pexels-photo-3985485.jpeg?auto=compress&cs=tinysrgb&w=1600",
+        "dim": 0.5
+      },
+      "animation": "cascade",
+      "transition": "zoom",
+      "nav": null,
+      "notes": "The BrainStim partnership brings TMS treatment onto the commercial floating sauna and adds neuroplasticity monitoring for guests after the one-day or two-day programs.",
+      "status": "none"
+    },
+    {
+      "id": "s9",
+      "position": 11,
+      "layout": "contrast",
+      "props": {
+        "kicker": "Differentiation",
+        "title": "Why This is Different.",
+        "left": {
+          "label": "Conventional wellness",
+          "title": "Single-service Providers",
+          "points": [
+            "One service: massage, fitness, meditation, or spa",
+            "Customers organize each activity independently",
+            "Limited to indoor clinical settings",
+            "No coordination between providers",
+            "Single revenue stream"
+          ]
+        },
+        "right": {
+          "label": "Cooper's Cove",
+          "title": "Integrated Destination",
+          "points": [
+            "Wellness + outdoor adventure + dining in one place",
+            "Coordinated itinerary — guests book one package",
+            "Indoor treatments and outdoor experiences combined",
+            "Established on-site partner businesses",
+            "Multiple revenue streams and entry points"
+          ]
+        }
+      },
+      "background": {
+        "type": "color",
+        "color": "var(--bg)"
+      },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "The core differentiator: coordination. Most wellness businesses offer one service. We combine wellness practitioners, guided outdoor adventure, waterfront dining, and a floating sauna — all bookable as one experience.",
+      "status": "none"
+    },
+    {
+      "id": "s10",
+      "position": 12,
+      "layout": "statGrid",
+      "props": {
+        "kicker": "Target Markets",
+        "title": "Seven Customer Segments.",
+        "stats": [
+          {
+            "value": "7",
+            "label": "Customer segments",
+            "caption": "Visitors, locals, groups, corporate, active-living, returning, couples"
+          },
+          {
+            "value": "16",
+            "label": "Guests per cohort",
+            "caption": "Capacity per retreat, subject to room and practitioner availability"
+          },
+          {
+            "value": "3",
+            "label": "Entry points",
+            "caption": "Full retreats, build-your-own programs, standalone appointments"
+          },
+          {
+            "value": "4",
+            "label": "Revenue streams",
+            "caption": "One-day, two-day, custom programs, individual appointments"
+          }
+        ]
+      },
+      "background": {
+        "type": "color",
+        "color": "var(--bg)"
+      },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "The range of entry points broadens the customer base and reduces dependence on any single package. Not every customer needs the full retreat — some just book acupuncture or a sauna session.",
+      "status": "none"
+    },
+    {
+      "id": "s11",
+      "position": 13,
+      "layout": "section",
+      "props": {
+        "n": 4,
+        "kicker": "Section 04",
+        "title": "Products & Services",
+        "image": "https://images.pexels.com/photos/6483190/pexels-photo-6483190.jpeg?auto=compress&cs=tinysrgb&w=1600",
+        "dim": 0.5
+      },
+      "background": {
+        "type": "image",
+        "url": "https://images.pexels.com/photos/6483190/pexels-photo-6483190.jpeg?auto=compress&cs=tinysrgb&w=1600",
+        "dim": 0.5
+      },
+      "animation": "cascade",
+      "transition": "zoom",
+      "nav": null,
+      "notes": "Section break — into the product offering.",
+      "status": "none"
+    },
+    {
+      "id": "s12",
+      "position": 14,
+      "layout": "timeline",
+      "props": {
+        "kicker": "An example of an itinerary; this can be offered in 1 or 2 day options.",
+        "title": "A Coordinated Itinerary.",
+        "items": [
+          {
+            "time": "Day 1",
+            "title": "Welcome & Orientation",
+            "body": "Introduction to the retreat and meet the practitioners."
+          },
+          {
+            "time": "Day 1",
+            "title": "Breathwork & Meditation",
+            "body": "Guided breathwork and meditation in rotating groups."
+          },
+          {
+            "time": "Day 1",
+            "title": "E-bike to Sooke Potholes",
+            "body": "Guided electric-bike outing, subject to route and safety requirements."
+          },
+          {
+            "time": "Day 1",
+            "title": "Lunch",
+            "body": "Group dining at Stickleback Eatery, coordinated with the schedule."
+          },
+          {
+            "time": "Day 1",
+            "title": "Coaching & Sound Therapy",
+            "body": "Life coaching and sound therapy in rotating groups."
+          },
+          {
+            "time": "Day 1",
+            "title": "Galloping Goose Walk & Kayaking",
+            "body": "Groups rotate between guided walk and Rush Adventures kayaking."
+          },
+          {
+            "time": "Day 1",
+            "title": "Hyperbaric, Red-light & Acupuncture",
+            "body": "Scheduled treatment sessions alongside personal reflection time."
+          },
+          {
+            "time": "Day 1",
+            "title": "Adrift Floating Sauna",
+            "body": "Waterfront sauna experience, subject to operational availability."
+          },
+          {
+            "time": "Day 1",
+            "title": "Dinner",
+            "body": "Oceanfront dinner at Stickleback Eatery to close the retreat."
+          }
+        ]
+      },
+      "background": {
+        "type": "color",
+        "color": "var(--bg)"
+      },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "This is the flagship product. Two days, 16 guests, three cohorts per week target. The schedule is a planning framework — exact timings depend on equipment, practitioners, weather, and tides. Key operational issue: mapping how 16 guests rotate through individual treatments in the afternoon.",
+      "status": "none"
+    },
+    {
+      "id": "s13",
+      "position": 15,
+      "layout": "pricing",
+      "props": {
+        "kicker": "Service Offering",
+        "title": "Three Ways to Participate.",
+        "tiers": [
+          {
+            "name": "One-Day Retreat",
+            "price": "Intro",
+            "period": "per guest",
+            "blurb": "A lower-commitment introduction to the Elementa experience.",
+            "features": [
+              "Up to 16 participants per program",
+              "~4 experiences from the menu",
+              "Breathwork, meditation, sound therapy, coaching",
+              "Red-light, acupuncture, outdoor activities, sauna",
+              "Meals coordinated through Stickleback Eatery"
+            ]
+          },
+          {
+            "name": "Two-Day Signature",
+            "price": "Flagship",
+            "period": "per cohort",
+            "blurb": "The comprehensive experience — wellness, adventure, dining, and waterfront relaxation.",
+            "features": [
+              "16 guests per cohort, 3 cohorts/week target",
+              "Full itinerary across two days",
+              "E-bike, kayaking, floating sauna",
+              "Hyperbaric, red-light, acupuncture",
+              "All meals at Stickleback Eatery",
+              "Closing session and follow-up"
+            ],
+            "highlight": true,
+            "badge": "Core product"
+          },
+          {
+            "name": "Build-Your-Own",
+            "price": "Flexible",
+            "period": "per service",
+            "blurb": "Customers select individual services or create a personalized half-day.",
+            "features": [
+              "Book single practitioners directly",
+              "Acupuncture, massage, breathwork, coaching",
+              "Red-light therapy and sauna sessions",
+              "Combine wellness with kayaking or dining",
+              "Ideal for locals and returning customers"
+            ]
+          }
+        ]
+      },
+      "background": {
+        "type": "color",
+        "color": "var(--bg)"
+      },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "Three tiers plus standalone appointments. The two-day retreat is the flagship, but the build-your-own and standalone options capture locals and visitors who can't commit to a full retreat. This flexibility is what broadens the revenue base.",
+      "status": "none"
+    },
+    {
+      "id": "s14",
+      "position": 16,
+      "layout": "section",
+      "props": {
+        "n": 5,
+        "kicker": "Section 05",
+        "title": "Operating Model & Launch",
+        "image": "https://images.pexels.com/photos/24861049/pexels-photo-24861049.jpeg?auto=compress&cs=tinysrgb&w=1600",
+        "dim": 0.5
+      },
+      "background": {
+        "type": "image",
+        "url": "https://images.pexels.com/photos/24861049/pexels-photo-24861049.jpeg?auto=compress&cs=tinysrgb&w=1600",
+        "dim": 0.5
+      },
+      "animation": "cascade",
+      "transition": "zoom",
+      "nav": null,
+      "notes": "Section break — how the business operates and launches.",
+      "status": "none"
+    },
+    {
+      "id": "s15",
+      "position": 17,
+      "layout": "steps",
+      "props": {
+        "kicker": "Launch Plan",
+        "title": "A Staged Approach to Reduce Risk.",
+        "items": [
+          {
+            "title": "Feasibility & Property Review",
+            "body": "Verify floor plan, permitted uses, waterfront and partner arrangements, research competitors."
+          },
+          {
+            "title": "Service & Layout Design",
+            "body": "Select equipment, map room layout, develop treatment rotations, finalize retreat itinerary."
+          },
+          {
+            "title": "Commercial Planning",
+            "body": "Confirm practitioner agreements, partner pricing, package inclusions, booking systems."
+          },
+          {
+            "title": "Renovation & Setup",
+            "body": "Complete approved renovations, install equipment, establish safety procedures."
+          },
+          {
+            "title": "Pilot Operation",
+            "body": "Run trial programs, test the guest journey, measure service times, validate economics."
+          },
+          {
+            "title": "Public Launch & Refinement",
+            "body": "Launch retreat packages and appointments, monitor utilization, adjust to demand."
+          }
+        ]
+      },
+      "background": {
+        "type": "color",
+        "color": "var(--bg)"
+      },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "We don't commit all capital before validating the model. Six stages from feasibility through public launch. The pilot phase is critical — we test with small groups before scaling to the target of three two-day retreats per week.",
+      "status": "none"
+    },
+    {
+      "id": "s21",
+      "position": 18,
+      "layout": "pillars",
+      "props": {
+        "title": "Why Elementa",
+        "items": [
+          {
+            "title": "Differentiated Experience",
+            "body": "Wellness, outdoor adventure, dining, and waterfront relaxation coordinated at one destination — not available elsewhere on southern Vancouver Island."
+          },
+          {
+            "title": "Multiple Revenue Opportunities",
+            "body": "Customers book complete retreats, create personalized programs, or access individual practitioners. Four revenue streams reduce dependence on any single package."
+          },
+          {
+            "title": "Flexible Use of Existing Space",
+            "body": "Shared treatment rooms and a multi-purpose group room control renovation costs while supporting a broader service offering."
+          }
+        ],
+        "large": true
+      },
+      "background": {
+        "type": "gradient",
+        "from": "#0a1820",
+        "to": "#070d12",
+        "angle": 160
+      },
+      "animation": "cascade",
+      "transition": null,
+      "nav": null,
+      "notes": "Close on the three principal strengths. The combination is the moat — no single competitor offers this mix. The existing infrastructure keeps capital costs down. And the multi-tier revenue model means we're not betting everything on one product.",
+      "status": "none"
+    },
+    {
+      "id": "s22",
+      "position": 19,
+      "layout": "cover",
+      "props": {
+        "kicker": "Thank you",
+        "title": "Restore and Reconnect\nOn the ==Sooke Waterfront==.",
+        "foot": "Elementa Wellness & Adventure Retreat · 5449 Sooke Road, Sooke, BC"
+      },
+      "background": {
+        "type": "gradient",
+        "from": "#0a1820",
+        "to": "#070d12",
+        "angle": 160
+      },
+      "animation": "fade",
+      "transition": "zoom",
+      "nav": null,
+      "notes": "Thank the audience. The next steps are clear: validate demand, confirm the physical space, establish practitioner agreements, and build realistic projections. We're seeking investors who want to be part of a distinctive Vancouver Island destination.",
+      "status": "none"
+    }
+  ]
+}

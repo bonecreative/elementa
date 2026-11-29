@@ -1,0 +1,56 @@
+/* ===================================================================
+   THEME TOKENS — Cooper's Cove Wellness & Adventure Retreat
+   A coastal, earthy palette: deep ocean teal-green accent on a
+   dark slate base. Organic, calm, premium.
+   =================================================================== */
+:root {
+  /* Surfaces — atmosphere / glow mix from --accent */
+  --bg: #070d12;
+  --bg-grad-1: color-mix(in srgb, var(--accent) 10%, transparent);
+  --bg-grad-2: color-mix(in srgb, var(--accent) 6%, transparent);
+  --surface: rgba(255, 255, 255, 0.045);
+  --surface-2: rgba(255, 255, 255, 0.07);
+
+  /* Ink */
+  --fg: #eef3f0;
+  --fg-muted: #93a39c;
+  --fg-faint: #586864;
+
+  /* Hairlines */
+  --hair: rgba(255, 255, 255, 0.1);
+  --hair-2: rgba(255, 255, 255, 0.06);
+
+  /* Accent — coastal teal-green */
+  --primary: #2a9d8f;
+  --accent: #2a9d8f;
+  --accent-ink: #ffffff;
+
+  /* Radius */
+  --radius: 22px;
+  --radius-sm: 12px;
+  --radius-lg: 26px;
+
+  /* Depth */
+  --shadow: 0 50px 120px -50px rgba(0, 0, 0, 0.9);
+  --glow: 0 30px 80px -40px color-mix(in srgb, var(--accent) 45%, transparent);
+
+  /* Type */
+  --font-head: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display',
+    sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text',
+    sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Motion */
+  --dur: 0.4s;
+  --ease: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Atmosphere */
+  --grain: 0.035;
+  --vignette: rgba(0, 0, 0, 0.22);
+
+  /* Responsive gutter */
+  --gutter: clamp(28px, 6vw, 120px);
+  --gutter-y: clamp(40px, 8vh, 96px);
+}
