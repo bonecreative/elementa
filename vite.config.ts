@@ -145,6 +145,7 @@ function deckFilePlugin(): Plugin {
 }
 
 export default defineConfig({
+  base: './',
   plugins: [react(), deckFilePlugin()],
   resolve: {
     tsconfigPaths: true,
