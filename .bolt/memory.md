@@ -4,8 +4,9 @@
 
 - Pitch deck for **Elementa Wellness & Adventure Retreat**, an integrated wellness, education, neuroscience, and outdoor-adventure destination on the Sooke waterfront, British Columbia.
 - Audience: investors, stakeholders evaluating the financial opportunity.
-- Slide structure includes cover, vision statement, differentiation, pricing, agenda, principles, asset tiles, comparison panels, itinerary, launch plan, and closing pillars.
+- Slide structure includes cover, vision statement, differentiation, pricing, agenda (TOC), principles, asset tiles, comparison panels, itinerary, launch plan, and closing pillars.
 - Deck contains 51 titles and headings across all slides.
+- Five section dividers exist for: Vision & Mission, Location & Property, Business Opportunity, Products & Services, Operating Model.
 
 ## Brand personality & voice
 
@@ -19,6 +20,8 @@
 - Layout props follow schema in `src/data/layoutProps.ts`.
 - Slide structure/styling governed by `.bolt/skills/slides/SKILL.md`.
 - Deck title appears in browser tab and PDF export metadata.
+- TOC/agenda rows are clickable in interactive mode: pointer cursor on hover, keyboard-accessible (Tab + Enter). In static exports (PDF), rows render as plain text without links.
+- Navigation function added to deck context for programmatic slide jumping.
 
 ## Decisions, constraints & rationale
 
@@ -35,6 +38,7 @@
 - `dist/_redirects` is a Bolt/Netlify-hosting file intentionally absent for GitHub Pages deploys; its absence is not a build failure.
 - MIME-type error root cause: GitHub Pages was serving raw source files instead of built `dist/` output; fixed by switching Pages source to "GitHub Actions".
 - "Cooper's Cove" fully removed from deck; vision statement, differentiation, and pricing slides now use "Elementa Wellness Adventure Retreat" (no ampersand). Closing slide footer reads "Elementa Wellness Adventure Retreat · 5449 Sooke Road, Sooke, BC".
+- TOC entries tagged with target slide IDs to enable in-deck navigation to section dividers.
 
 ## Open questions & assumptions
 
