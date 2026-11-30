@@ -65,7 +65,7 @@ export type QuoteProps = Scaled<{
 export type AgendaProps = Scaled<{
   kicker?: string;
   title?: string;
-  items: { title: string; hint?: string }[];
+  items: { title: string; hint?: string; goTo?: string }[];
 }>;
 
 export type StepsProps = Scaled<{

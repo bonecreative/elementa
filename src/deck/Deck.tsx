@@ -249,8 +249,17 @@ export default function Deck({
   });
 
   const liveCtx = useMemo(
-    () => ({ clicks, isStatic: false, registerMax }),
-    [clicks, registerMax]
+    () => ({
+      clicks,
+      isStatic: false,
+      registerMax,
+      goTo: (slideId: string) => {
+        const index = slides.findIndex((s) => s.id === slideId);
+
+        if (index >= 0) go(index);
+      },
+    }),
+    [clicks, registerMax, slides, go]
   );
 
   const hasPrev = slideIndex > 0 || clicks > 0;

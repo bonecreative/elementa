@@ -2,7 +2,7 @@ import { motion, useReducedMotion } from 'motion/react';
 import Reveal from '../deck/Reveal';
 import { useDeck } from '../deck/DeckContext';
 
-export type AgendaItem = string | { title: string; hint?: string };
+export type AgendaItem = string | { title: string; hint?: string; goTo?: string };
 
 export default function Agenda({
   kicker,
@@ -13,7 +13,7 @@ export default function Agenda({
   title?: string;
   items: AgendaItem[];
 }) {
-  const { isStatic } = useDeck();
+  const { isStatic, goTo } = useDeck();
   const reduce = useReducedMotion();
   const animate = !isStatic && !reduce;
 
@@ -45,11 +45,32 @@ export default function Agenda({
         <div className="agenda">
           {items.map((it, i) => {
             const item = typeof it === 'string' ? { title: it } : it;
+            const clickable = !!item.goTo && !!goTo;
 
             return (
               <motion.div
                 key={i}
                 className="agenda-row"
+                role={clickable ? 'button' : undefined}
+                tabIndex={clickable ? 0 : undefined}
+                style={clickable ? { cursor: 'pointer' } : undefined}
+                onClick={
+                  clickable && item.goTo
+                    ? () => {
+                        goTo?.(item.goTo!);
+                      }
+                    : undefined
+                }
+                onKeyDown={
+                  clickable && item.goTo
+                    ? (ev) => {
+                        if (ev.key === 'Enter' || ev.key === ' ') {
+                          ev.preventDefault();
+                          goTo?.(item.goTo!);
+                        }
+                      }
+                    : undefined
+                }
                 initial={animate ? { opacity: 0, x: -16 } : false}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{

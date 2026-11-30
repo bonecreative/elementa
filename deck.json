@@ -43,23 +43,28 @@
         "items": [
           {
             "title": "Vision & Mission",
-            "hint": "The concept"
+            "hint": "The concept",
+            "goTo": "s3"
           },
           {
             "title": "Location & Property",
-            "hint": "The asset"
+            "hint": "The asset",
+            "goTo": "s6"
           },
           {
             "title": "Business Opportunity",
-            "hint": "The market"
+            "hint": "The market",
+            "goTo": "s8"
           },
           {
             "title": "Products & Services",
-            "hint": "The offering"
+            "hint": "The offering",
+            "goTo": "s11"
           },
           {
             "title": "Operating Model",
-            "hint": "How it works"
+            "hint": "How it works",
+            "goTo": "s14"
           }
         ]
       },
