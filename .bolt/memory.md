@@ -28,9 +28,15 @@
 - Global/authoritative instructions live in `.bolt/prompt`; not duplicated here.
 - Cover title set to "Elementa Wellness & Adventure Retreat"; descriptive paragraph mentions wellness, education, neuroscience, and outdoor adventure on the Sooke waterfront.
 - **All 51 titles and headings use Title Case** with prepositions and small words (of, for, and, with, to, the) kept lowercase mid-title; first and last words always capitalized. Proper nouns remain capitalized: Elementa, Sooke, BrainStim, Stickleback Eatery, Rush Adventures, Adrift Floating Sauna. Cover highlighted phrase untouched.
-- Previous decision was Sentence Caps; user explicitly requested Title Case with preposition exception — now applied across the entire deck.
+- **Deployment target: GitHub Pages** with custom domain `elementahealing.com`.
+- GitHub Actions workflow (`.github/workflows/deploy.yml`) auto-builds and deploys `dist/` to Pages on every sync to `main`.
+- `.nojekyll` included in build output to bypass Jekyll processing.
+- CNAME file included in published folder for `elementahealing.com` custom domain.
+- `dist/_redirects` is a Bolt/Netlify-hosting file intentionally absent for GitHub Pages deploys; its absence is not a build failure.
+- MIME-type error root cause: GitHub Pages was serving raw source files instead of built `dist/` output; fixed by switching Pages source to "GitHub Actions".
 
 ## Open questions & assumptions
 
+- User still needs to perform one-time GitHub setup: repo Settings → Pages → Source → "GitHub Actions".
 - "Cooper's Cove" still appears on vision statement, differentiation, and pricing slides; user has not yet decided whether to rebrand those to Elementa.
 - Concrete brand colors and typography tokens not yet inspected from `src/styles/tokens.css`.
