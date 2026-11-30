@@ -2,7 +2,7 @@
   "boltSlidesVersion": 1,
   "boltSlidesId": "11011050-f9d6-4d43-8a9e-3e43af51bbaf",
   "deck": {
-    "title": "Elementa Wellness & Adventure Retreat",
+    "title": "Elementa Wellness Adventure Retreat",
     "transition": "fade",
     "font": "inter",
     "accent": "#2a9d8f"
@@ -683,7 +683,7 @@
       "props": {
         "kicker": "Thank you",
         "title": "Restore and Reconnect\nOn the ==Sooke Waterfront==.",
-        "foot": "Elementa Wellness & Adventure Retreat · 5449 Sooke Road, Sooke, BC"
+        "foot": "Elementa Wellness Adventure Retreat · 5449 Sooke Road, Sooke, BC"
       },
       "background": {
         "type": "gradient",
